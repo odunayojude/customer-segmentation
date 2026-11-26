@@ -26,8 +26,3 @@ Mall Customers dataset from Kaggle.
 
 ## Tools
 Python, pandas, scikit-learn, matplotlib, seaborn
-
-```python
-plt.savefig("../cluster_plot.png", dpi=150, bbox_inches="tight")
-plt.show()
-```
